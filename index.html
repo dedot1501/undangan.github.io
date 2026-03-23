@@ -1,0 +1,438 @@
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sholihin & ..</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Work+Sans:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+    <!-- simplle couldwond -->
+    <link rel="stylesheet" href="countdown/default.min.css">
+    <link rel="stylesheet" href="countdown/simplyCountdown.js">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <section id="hero" class="hero w-100 h-100 p-3 mx-auto text-center d-flex  justify-content-center align-items-center text-white">
+        <main>
+            <h4>Kepada Yth. Bapak/Ibu/Saudara/i,</h4>
+            <h1>Muhib & Qiqi</h1>
+            <p>Akan melangsungkan pernikahan dalam:</p>
+            <div class="simply-countdown"></div>
+            <a href="#undangan" class="btn btn-lg mt-4" onclick="enableScroll()">Lihat undangan</a>
+        </main>
+    </section>
+
+
+    <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">Muhib & Qiqi</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Muhib & Qiqi</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="#home">Home</a>
+                    <a class="nav-link" href="#info">Info</a>
+                    <a class="nav-link" href="#story">Quotes</a>
+                    <a class="nav-link" href="#rsvp">RSVP</a>
+                    <a class="nav-link" href="#lokasi">Lokasi</a>
+                </div>
+            </div>
+            </div>
+        </div>  
+    </nav>
+
+    <section id="home" class="home">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h2>Acara Pernikahan</h2>
+                    <h3>Diselenggarakan Pada Rabu, 1 April 2026 di Majidi, Lombok Timur.</h3>
+                    <p>Oleh karena itu, Kami bermaksud untuk mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara pernikahan kami.</p>
+                </div>
+            </div>
+
+
+            <div class="row couple">
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-8 text-end">
+                            <h3>Muhibbussholihin</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident blanditiis repellendus itaque voluptate quia alias nisi maiores libero, earum facere sequi incidunt excepturi animi adipisci ipsum, fugit modi quo illum!</p>
+                            <p>Putra dari al-mukarrom Bpk TGH. Ilhamdi<br> dan <br> Ibu H. Bariah</p>
+                        </div>
+                        <div class="col-4">
+                            <img src="img/profil01.jpg" alt="Muhibbussholihin" class="img-responsive rounded-circle">
+                        </div>
+                    </div>
+                </div>
+
+                <span class="heart"><i class="bi bi-heart-fill"></i></span>
+
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-4">
+                            <img src="img/profil02.jpg" alt="Rizqi Ulvaturrohmi" class="img-responsive rounded-circle">
+                        </div>
+                        <div class="col-8">
+                            <h3>Rizqi Ulvaturrohmi</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident blanditiis repellendus itaque voluptate quia alias nisi maiores libero, earum facere sequi incidunt excepturi animi adipisci ipsum, fugit modi quo illum!</p>
+                            <p>Putri dari Bpk. H. Hafifuddin (alm)<br> dan <br> Ibu Hamdiyah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="info" class="info">
+        <div class="container">
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-8 col-10 text-center">
+                    <h2>Informasi Acara</h2>
+                    <p class="alamat">Alamat: YPP AL-Majidiyah <br> Majidi, Kec. Selong, Kabupaten Lombok Timur.</p>
+                    <a href="https://maps.app.goo.gl/oeHdrTrYR9YnhNjb6" target="_blank" class="btn btn-light btn-sm my-3">Lihat di Google Maps</a>
+                    <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tujuan namun tidak ada tanda-tanda dilangsungkan pernikahan boleh jadi anda salah jadwal, atau salah tempat.</p>
+                </div>
+            </div>
+
+
+            <div class="row justify-content-center">
+                <div class="col-md-5 col-10">
+                    <div class="card text-center text-bg-light mb-5">
+                        <div class="card-header">Akad Nikah</div>
+                        <div class="card-body">
+                            <div class="row justify-content-center">
+                                <div class="col-md-6">
+                                    <i class="bi bi-clock d-block"></i>
+                                    <span>08.00 - 10.00</span>
+                                </div>
+                                <div class="col-md-6">
+                                    <i class="bi bi-calendar3 d-block"></i>
+                                    <span>Rabu, 1 April 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kehhusyuan seluruh proses
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 col-10">
+                    <div class="card text-center text-bg-light">
+                        <div class="card-header">Resepsi</div>
+                        <div class="card-body">
+                            <div class="row justify-content-center">
+                                <div class="col-md-6">
+                                    <i class="bi bi-clock d-block"></i>
+                                    <span>11.00 - 13.00</span>
+                                </div>
+                                <div class="col-md-6">
+                                    <i class="bi bi-calendar3 d-block"></i>
+                                    <span>Rabu, 1 April 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kehhusyuan seluruh proses
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="story">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <h2>Quotes</h2>
+                    <p>Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir." <br>
+                        - QS. Ar-Rum : 21 -
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <ul class="timeline">
+                        <li>
+                            <div class="timeline-image" style="background-image: url(img/qoutes/habib_umar.jpg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Habib Umar Bin Hafidz</h3>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Jangan kamu menikah karna jatuh cinta, tapi menikahlah karena kamu yakin bahwa surga akan lebih dekat ketika kau bersamanya.</p>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="timeline-inverted">
+                            <div class="timeline-image" style="background-image: url(img/qoutes/Al-Habib-Abdullah-bin-Muhammad-Baharun.jpg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Habib Abdullah bin Muhammad Baharun</h3>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Jadikan cinta yang bermuara dari hati kita sebagai cabang cinta kita kepada Allah. Cinta Allah adalah dasarnya. Apapun yang dicintainya maka akan kita cintai</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="timeline-image" style="background-image: url(img/qoutes/tgb.jpeg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>TGB. Muhammad Zainul Majdi</h3>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Pernikahan adalah ibadah yang paling lama durasinya. Maka, jangan jalani dengan sekadar mengikuti emosi, tapi bangunlah di atas pondasi kesabaran dan ketaatan kepada Allah.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="timeline-inverted">
+                            <div class="timeline-image" style="background-image: url(img/qoutes/gus.jpg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Gus Baha</h3>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Menikah itu ladang sabar. Kalau belum siap sabar, jangan dulu nikah. Karena dirumah tangga, kamu akan diuji oleh orang yang kamu cintai sendiri.</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="rsvp" class="rsvp">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <h2>Konfirmasi Kehadiran</h2>
+                    <p>Isi formulir di bawah ini untuk mengkonfirmasi kehadiran Anda.</p>
+                </div>
+            </div>
+
+
+            <form class="row row-cols-md-auto g-3 align-items-center justify-content-center" method="POST" action="https://script.google.com/macros/s/AKfycbxLmDXvu2_3hxZ697Y_FgyltFSNx88zKde4B48GMYNEIkmZjkOuZ2CFcpgW4lw6zrxH/exec"
+            id="my-form">
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="nama" class="form-label">Nama</label>
+                        <input type="text" class="form-control" id="nama" name="nama">
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="jumlah" class="form-label">Jumlah</label>
+                        <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="20" length="1" value="1">
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="status" class="form-label">Konfirmasi</label>
+                        <select name="status" id="status" class="form-select">
+                            <option selected>Pilih salah satu</option>
+                            <option value="Hadir">Datang</option>
+                            <option value="Tidak Hadir">Halangan</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-12" style="margin-top: 35px;">
+                    <button class="btn btn-primary">Kirim</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="lokasi" class="lokasi">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <span>Anda bisa scend lokasi</span>
+                    <h2>Secend Tempat Acara</h2>
+                    <p>Anda bisa mensecend lokasi acara menggunakan hp di aplikasi secend</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center text-center">
+                <div class="col-md-6">
+                    <ul class="list-group">
+                        <li class="list-group-item">
+                            <div class="fw-bold">Barkod Lokasi</div>
+                            <img src="img/barkod.jpeg" alt="Barkod Lokasi" class="img-thumbnail" width="150">
+                        </li>
+                    </ul>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <small class="block">&copy; 2026 Muhib & Qiqi. All rights reserved.</small>
+                    <small class="block">Design by <a href="https://instagram.com/dedot_1501">@dedot_1501</a></small>
+                    <ul class="mt-3">
+                        <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="#"><i class="bi bi-youtube"></i></a></li>
+                        <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="audio-container">
+        <audio id="song" autoplay loop>
+            <source src="audio/lagu.mp3" type="audio/mp3">
+        </audio>
+
+        <div class="audio-icon-wrapper" style="display: none;">
+            <i class="bi bi-disc"></i>
+        </div>
+    </div>
+
+
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+
+
+    <script type="module">
+        // Import fungsi 'x' (default export) dari filemu
+        import simplyCountdown from './countdown/simplyCountdown.js';
+
+        // Jalankan countdown
+        simplyCountdown('.simply-countdown', {
+            year: 2026, // Target year (required)
+            month: 4, // Target month [1-12] (required)
+            day: 1, // Target day [1-31] (required)
+            hours: 9, // Target hour [0-23], default: 0
+            words: { // Custom labels, with lambda for plurals
+                days: { root: 'hari', lambda: (root, n) => n > 1 ? root + 's' : root },
+                hours: { root: 'jam', lambda: (root, n) => n > 1 ? root + 's' : root },
+                minutes: { root: 'menit', lambda: (root, n) => n > 1 ? root + 's' : root },
+                seconds: { root: 'detik', lambda: (root, n) => n > 1 ? root + 's' : root }
+            },
+        });
+    </script>
+
+    <script>
+        const hamberger = document.querySelector('.navbar-toggler');
+        const stikyTop = document.querySelector('.sticky-top');
+        const offcanvas = document.querySelector('.offcanvas');
+
+        hamberger.addEventListener('click', function() {
+            stikyTop.style.overflow = 'visible';
+        });
+
+        offcanvas.addEventListener('hidden.bs.offcanvas', function() {
+            stikyTop.style.overflow = 'hidden';
+        });
+    </script>
+
+    <script>
+        const rootElement = document.querySelector(":root");
+        const audioIconWrapper = document.querySelector('.audio-icon-wrapper');
+        const audioIcon = document.querySelector('.audio-icon-wrapper i');
+        const song = document.querySelector('#song');
+        let isPlaying = false;
+
+
+        function disableScroll () {
+            scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+            window.onscroll = function() {
+                window.scrollTo(scrollTop, scrollLeft);
+            }
+
+            rootElement.style.scrollBehavior = 'auto';
+        }
+
+        function enableScroll () {
+            window.onscroll = function() {};
+            rootElement.style.scrollBehavior = 'smooth';
+
+            // localStorage.setItem('opened', 'true');
+
+            playAudio();
+        }
+
+        function playAudio() {
+            song.volume = 0.4;
+            audioIconWrapper.style.display = 'flex';
+            song.play();
+            isPlaying = true;
+        }
+
+
+        audioIconWrapper.onclick = function() {
+            if (isPlaying) {
+                song.pause();
+                audioIcon.classList.remove('bi-disc');
+                audioIcon.classList.add('bi-pause-circle');
+            } else {
+                song.play();
+                audioIcon.classList.add('bi-disc');
+                audioIcon.classList.remove('bi-pause-circle');
+            }
+
+            isPlaying = !isPlaying
+        }
+
+        // if(!localStorage.getItem('opened')) {
+
+        //     disableScroll();
+        // }
+        disableScroll();
+    </script>
+
+    <script>
+        window.addEventListener("load", function() {
+            const form = document.getElementById('my-form');
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();
+                const data = new FormData(form);
+                const action = e.target.action;
+                fetch(action, {
+                    method: 'POST',
+                    body: data,
+                })
+                .then(() => {
+                    alert("Kehadiran berhasil dikirim!");
+                })
+            });
+        });
+
+    </script>
+
+  </body>
+</html>

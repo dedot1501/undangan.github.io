@@ -1,0 +1,77 @@
+:root {
+    --pink: #f14e95;
+    --bg: #0a0a0a;
+    --shadow: 0 2px 2px rgb(0, 0, 0 / 0.5);
+}
+
+/* Container utama */
+.simply-countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Jarak antar lingkaran */
+    margin-top: 20px;
+}
+
+/* Styling Lingkaran */
+.simply-countdown > .simply-section {
+    width: 80px !important;    /* Lebar wajib sama dengan tinggi */
+    height: 80px !important;   /* Tinggi wajib sama dengan lebar */
+    background: var(--pink) !important;
+    border-radius: 50% !important; /* Membuat bulat sempurna */
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow halus di bawah */
+    border: none !important; /* Menghapus border bawaan jika ada */
+    padding: 0 !important;   /* Reset padding agar lingkaran tidak lonjong */
+}
+/* Bungkus angka dan teks di dalam lingkaran */
+.simply-countdown > .simply-section > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+/* Pastikan teks tetap putih dan rapi */
+.simply-countdown > .simply-section .simply-amount {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white !important;
+}
+
+.simply-countdown > .simply-section .simply-word {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: white !important;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+@media (min-width:640px){
+    .simply-countdown>.simply-section{
+        width:75px;
+        height:75px;
+        padding:1.75rem
+    }
+    .simply-countdown>.simply-section .simply-amount{
+        font-size:1.75rem
+    }
+    .simply-countdown>.simply-section .simply-word{
+        font-size:.75rem
+    }
+}
+@media (min-width:1024px){
+    .simply-countdown>.simply-section{
+        width:90px;
+        height:90px;
+        padding:2rem
+    }
+    .simply-countdown>.simply-section .simply-amount{
+        font-size:2rem
+    }
+    .simply-countdown>.simply-section .simply-word{
+        font-size:.8rem
+    }
+}
