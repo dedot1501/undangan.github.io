@@ -72,7 +72,7 @@
                     <div class="row">
                         <div class="col-8 text-end">
                             <h3>Muhibbussholihin</h3>
-                            <p>Putra dari al-mukarrom Bpk TGH. Ilhamdi<br> dan <br> Ibu H. Bariah</p>
+                            <p>Putra dari al-mukarrom Bpk TGH. Ilhamdi<br> dan <br> Ibu H. Bariyah</p>
                         </div>
                         <div class="col-4">
                             <img src="img/profil01.jpg" alt="Muhibbussholihin" class="img-responsive rounded-circle">
@@ -127,7 +127,7 @@
                             </div>
                         </div>
                         <div class="card-footer">
-                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kehhusyuan seluruh proses
+                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kekhusyuan seluruh proses
                         </div>
                     </div>
                 </div>
@@ -147,7 +147,7 @@
                             </div>
                         </div>
                         <div class="card-footer">
-                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kehhusyuan seluruh proses
+                            Saat acara diharapkan untuk kondusif menjaga kehidmatan dan kekhusyuan seluruh proses
                         </div>
                     </div>
                 </div>
@@ -266,9 +266,9 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-md-8 col-10 text-center">
-                    <span>Anda bisa scend lokasi</span>
-                    <h2>Secend Tempat Acara</h2>
-                    <p>Anda bisa mensecend lokasi acara menggunakan hp di aplikasi secend</p>
+                    <span>Anda bisa scan lokasi</span>
+                    <h2>Scan Tempat Acara</h2>
+                    <p>Anda bisa mensecend lokasi acara menggunakan hp di aplikasi scan</p>
                 </div>
             </div>
 
@@ -324,21 +324,20 @@
 
 
     <script type="module">
-        // Import fungsi 'x' (default export) dari filemu
         import simplyCountdown from './countdown/simplyCountdown.js';
 
-        // Jalankan countdown
         simplyCountdown('.simply-countdown', {
-            year: 2026, // Target year (required)
-            month: 4, // Target month [1-12] (required)
-            day: 1, // Target day [1-31] (required)
-            hours: 9, // Target hour [0-23], default: 0
-            words: { // Custom labels, with lambda for plurals
-                days: { root: 'hari', lambda: (root, n) => n > 1 ? root + 's' : root },
-                hours: { root: 'jam', lambda: (root, n) => n > 1 ? root + 's' : root },
-                minutes: { root: 'menit', lambda: (root, n) => n > 1 ? root + 's' : root },
-                seconds: { root: 'detik', lambda: (root, n) => n > 1 ? root + 's' : root }
-            },
+            year: 2026, 
+            month: 4, 
+            day: 1, 
+            hours: 9, 
+            words: { 
+                // Kita kembalikan ke struktur awal tapi paksa lambda mengembalikan teks statis
+                days: { root: 'hari', lambda: (root, n) => root },
+                hours: { root: 'jam', lambda: (root, n) => root },
+                minutes: { root: 'menit', lambda: (root, n) => root },
+                seconds: { root: 'detik', lambda: (root, n) => root }
+            }
         });
     </script>
 
